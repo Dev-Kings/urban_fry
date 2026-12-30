@@ -220,7 +220,7 @@
                     </div>
                 </div>
 
-                <!-- Hero Appetizing Food Showcase Card (No broken external URLs) -->
+                <!-- Hero Appetizing Food Showcase Card -->
                 <div class="lg:col-span-5">
                     <div class="relative mx-auto max-w-sm lg:max-w-full">
                         <!-- Festive Badge -->
@@ -232,22 +232,37 @@
 
                         <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-5 sm:p-6 shadow-2xl">
                             <div class="grid grid-cols-2 gap-3.5">
-                                <div class="bg-gradient-to-br from-amber-400 to-orange-500 rounded-2xl p-4 text-center shadow-inner text-brand-dark">
-                                    <div class="text-5xl mb-2 drop-shadow-sm">🍟</div>
-                                    <h3 class="font-display font-extrabold text-base">Crispy Chips</h3>
-                                    <p class="text-xs font-bold opacity-85">Chipo @ KES 130</p>
+                                <div class="bg-gradient-to-br from-amber-400 to-orange-500 rounded-2xl overflow-hidden shadow-inner text-brand-dark flex flex-col">
+                                    <div class="h-28 w-full bg-amber-300/60 relative">
+                                        <img src="/images/chipo.jpeg" alt="Crispy golden chips (Chipo) at Urban Fry Kitale" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                        <div class="hidden w-full h-full items-center justify-center text-5xl">🍟</div>
+                                    </div>
+                                    <div class="p-3 text-center">
+                                        <h3 class="font-display font-extrabold text-sm sm:text-base">Crispy Chips</h3>
+                                        <p class="text-xs font-bold opacity-85">Chipo @ KES 130</p>
+                                    </div>
                                 </div>
-                                <div class="bg-gradient-to-br from-red-500 to-red-700 rounded-2xl p-4 text-center shadow-inner text-white border border-white/10">
-                                    <div class="text-5xl mb-2 drop-shadow-sm">🍗</div>
-                                    <h3 class="font-display font-extrabold text-base">Juicy Kuku</h3>
-                                    <p class="text-xs font-bold text-brand-gold">1/4 @ KES 250</p>
+                                <div class="bg-gradient-to-br from-red-500 to-red-700 rounded-2xl overflow-hidden shadow-inner text-white border border-white/10 flex flex-col">
+                                    <div class="h-28 w-full bg-red-900/40 relative">
+                                        <img src="/images/sindi_ya_chipo.jpeg" alt="Juicy fried Kuku and chips at Urban Fry Kitale" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                        <div class="hidden w-full h-full items-center justify-center text-5xl">🍗</div>
+                                    </div>
+                                    <div class="p-3 text-center">
+                                        <h3 class="font-display font-extrabold text-sm sm:text-base">Juicy Kuku</h3>
+                                        <p class="text-xs font-bold text-brand-gold">1/4 @ KES 250</p>
+                                    </div>
                                 </div>
-                                <div class="bg-gradient-to-br from-yellow-300 to-amber-500 rounded-2xl p-4 text-center shadow-inner text-brand-dark">
-                                    <div class="text-5xl mb-2 drop-shadow-sm">🥔</div>
-                                    <h3 class="font-display font-extrabold text-base">Spiced Bhajia</h3>
-                                    <p class="text-xs font-bold opacity-85">Full @ KES 170</p>
+                                <div class="bg-gradient-to-br from-yellow-300 to-amber-500 rounded-2xl overflow-hidden shadow-inner text-brand-dark flex flex-col">
+                                    <div class="h-28 w-full bg-amber-200/60 relative">
+                                        <img src="/images/sindi_ya_bhajia.jpeg" alt="Spiced Bhajia and sausages at Urban Fry Kitale" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                        <div class="hidden w-full h-full items-center justify-center text-5xl">🥔</div>
+                                    </div>
+                                    <div class="p-3 text-center">
+                                        <h3 class="font-display font-extrabold text-sm sm:text-base">Spiced Bhajia</h3>
+                                        <p class="text-xs font-bold opacity-85">Full @ KES 170</p>
+                                    </div>
                                 </div>
-                                <div class="bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl p-4 text-center shadow-inner text-white border border-white/10">
+                                <div class="bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl p-4 text-center shadow-inner text-white border border-white/10 flex flex-col justify-center">
                                     <div class="text-5xl mb-2 drop-shadow-sm">🌭</div>
                                     <h3 class="font-display font-extrabold text-base">Sindi Combos</h3>
                                     <p class="text-xs font-bold text-brand-gold">From KES 100</p>
@@ -292,18 +307,21 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <!-- Sindi 1 -->
-                <div class="bg-white rounded-3xl p-6 shadow-card border-2 border-amber-200 hover:border-brand-red transition-all hover:-translate-y-1 flex flex-col justify-between relative overflow-hidden">
-                    <div class="absolute top-4 right-4 bg-amber-100 text-amber-800 text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-card border-2 border-amber-200 hover:border-brand-red transition-all hover:-translate-y-1 flex flex-col justify-between relative">
+                    <div class="absolute top-4 right-4 z-10 bg-amber-100 text-amber-800 text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow-sm">
                         POPULAR
                     </div>
                     <div>
-                        <div class="w-16 h-16 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-4xl mb-4">
-                            🍟🌭
+                        <div class="h-44 w-full bg-amber-50 relative overflow-hidden">
+                            <img src="/images/sindi_ya_chipo.jpeg" alt="Sindi ya Chipo combo at Urban Fry" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden w-full h-full items-center justify-center text-5xl">🍟🌭</div>
                         </div>
-                        <h3 class="font-display font-extrabold text-xl text-gray-900 mb-1">Sindi ya Chipo</h3>
-                        <p class="text-gray-600 text-sm mb-4">Chipo kiasi (crispy golden fries) + 1 juicy Sausage.</p>
+                        <div class="p-6 pb-0">
+                            <h3 class="font-display font-extrabold text-xl text-gray-900 mb-1">Sindi ya Chipo</h3>
+                            <p class="text-gray-600 text-sm mb-4">Chipo kiasi (crispy golden fries) + 1 juicy Sausage.</p>
+                        </div>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                    <div class="flex items-center justify-between p-6 pt-4 mt-4 border-t border-gray-100">
                         <div>
                             <span class="block text-[11px] font-bold text-gray-400 uppercase">Combo Price</span>
                             <span class="font-display font-black text-2xl text-brand-red">KES 100</span>
@@ -315,18 +333,21 @@
                 </div>
 
                 <!-- Sindi 2 -->
-                <div class="bg-white rounded-3xl p-6 shadow-card border-2 border-amber-200 hover:border-brand-red transition-all hover:-translate-y-1 flex flex-col justify-between relative overflow-hidden">
-                    <div class="absolute top-4 right-4 bg-red-100 text-brand-red text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-card border-2 border-amber-200 hover:border-brand-red transition-all hover:-translate-y-1 flex flex-col justify-between relative">
+                    <div class="absolute top-4 right-4 z-10 bg-red-100 text-brand-red text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow-sm">
                         MUST TRY
                     </div>
                     <div>
-                        <div class="w-16 h-16 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-4xl mb-4">
-                            🥔🌭
+                        <div class="h-44 w-full bg-amber-50 relative overflow-hidden">
+                            <img src="/images/sindi_ya_bhajia.jpeg" alt="Sindi ya Bhajia with sausage at Urban Fry" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden w-full h-full items-center justify-center text-5xl">🥔🌭</div>
                         </div>
-                        <h3 class="font-display font-extrabold text-xl text-gray-900 mb-1">Sindi ya Bhajia</h3>
-                        <p class="text-gray-600 text-sm mb-4">Bhajia kiasi (spiced battered potatoes) + 1 juicy Sausage.</p>
+                        <div class="p-6 pb-0">
+                            <h3 class="font-display font-extrabold text-xl text-gray-900 mb-1">Sindi ya Bhajia</h3>
+                            <p class="text-gray-600 text-sm mb-4">Bhajia kiasi (spiced battered potatoes) + 1 juicy Sausage.</p>
+                        </div>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                    <div class="flex items-center justify-between p-6 pt-4 mt-4 border-t border-gray-100">
                         <div>
                             <span class="block text-[11px] font-bold text-gray-400 uppercase">Combo Price</span>
                             <span class="font-display font-black text-2xl text-brand-red">KES 150</span>
@@ -338,18 +359,21 @@
                 </div>
 
                 <!-- Sindi 3 -->
-                <div class="bg-gradient-to-br from-brand-red to-brand-dark text-white rounded-3xl p-6 shadow-xl border-2 border-brand-gold hover:-translate-y-1 transition-all flex flex-col justify-between relative overflow-hidden">
-                    <div class="absolute top-4 right-4 bg-brand-gold text-brand-dark text-[11px] font-black px-2.5 py-1 rounded-full">
+                <div class="bg-gradient-to-br from-brand-red to-brand-dark text-white rounded-3xl overflow-hidden shadow-xl border-2 border-brand-gold hover:-translate-y-1 transition-all flex flex-col justify-between relative">
+                    <div class="absolute top-4 right-4 z-10 bg-brand-gold text-brand-dark text-[11px] font-black px-2.5 py-1 rounded-full shadow-sm">
                         🔥 KING COMBO
                     </div>
                     <div>
-                        <div class="w-16 h-16 rounded-2xl bg-white/15 border border-white/20 flex items-center justify-center text-4xl mb-4">
-                            🍟🍗
+                        <div class="h-44 w-full bg-red-950/50 relative overflow-hidden">
+                            <img src="/images/sindi_ya_chipo.jpeg" alt="Sindi ya Kuku combo with chips and chicken at Urban Fry" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden w-full h-full items-center justify-center text-5xl">🍟🍗</div>
                         </div>
-                        <h3 class="font-display font-extrabold text-xl text-white mb-1">Sindi ya Kuku</h3>
-                        <p class="text-red-100 text-sm mb-4">Chipo kiasi (crispy golden fries) + tasty fried/roasted Kuku piece.</p>
+                        <div class="p-6 pb-0">
+                            <h3 class="font-display font-extrabold text-xl text-white mb-1">Sindi ya Kuku</h3>
+                            <p class="text-red-100 text-sm mb-4">Chipo kiasi (crispy golden fries) + tasty fried/roasted Kuku piece.</p>
+                        </div>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-white/15">
+                    <div class="flex items-center justify-between p-6 pt-4 mt-4 border-t border-white/15">
                         <div>
                             <span class="block text-[11px] font-bold text-brand-gold uppercase">Combo Price</span>
                             <span class="font-display font-black text-2xl text-brand-gold">KES 350</span>
@@ -395,7 +419,7 @@
         </div>
     </section>
 
-    <!-- 6. WHY CHOOSE URBAN FRY / INFO STRIP -->
+    <!-- 5. WHY CHOOSE URBAN FRY / INFO STRIP -->
     <section id="why-us" class="py-12 bg-gray-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
@@ -439,7 +463,7 @@
         </div>
     </section>
 
-    <!-- 7. LOCATION & CONTACT SECTION -->
+    <!-- 6. LOCATION & CONTACT SECTION -->
     <section id="contact" class="py-12 sm:py-16 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-10">
@@ -448,7 +472,7 @@
                 <p class="text-gray-600 text-sm sm:text-base">Walk in for hot takeaway or call us for swift delivery right to your doorstep.</p>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="max-w-2xl mx-auto">
                 <!-- Contact & Directions Card -->
                 <div class="bg-brand-cream rounded-3xl p-6 sm:p-8 border border-amber-200 shadow-card flex flex-col justify-between">
                     <div class="space-y-6">
@@ -498,63 +522,18 @@
 
                     <div class="mt-8 pt-6 border-t border-amber-200 flex flex-col sm:flex-row gap-3">
                         <a href="https://wa.me/254748761080?text=Hello%20Urban%20Fry!%20I%20would%20like%20to%20order." target="_blank" rel="noopener" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm flex items-center justify-center gap-2 transition-colors">
-                            <i class="fa-brands fa-whatsapp text-lg"></i> Order on 0748 761 080
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Chat on 0748 761 080
                         </a>
                         <a href="https://wa.me/254745480943?text=Hello%20Urban%20Fry!%20I%20would%20like%20to%20order." target="_blank" rel="noopener" class="flex-1 bg-gray-900 hover:bg-gray-800 text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm flex items-center justify-center gap-2 transition-colors">
-                            <i class="fa-brands fa-whatsapp text-lg text-brand-gold"></i> Order on 0745 480 943
+                            <i class="fa-brands fa-whatsapp text-lg text-brand-gold"></i> Chat on 0745 480 943
                         </a>
-                    </div>
-                </div>
-
-                <!-- Operating Hours Card -->
-                <div class="bg-gray-50 rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-card flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-6">
-                            <h3 class="font-display font-extrabold text-xl text-gray-900 flex items-center gap-2">
-                                <i class="fa-regular fa-clock text-brand-red"></i> Opening Hours
-                            </h3>
-                            <span id="open-status-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">
-                                Open Daily
-                            </span>
-                        </div>
-                        
-                        <div class="space-y-3 text-sm sm:text-base">
-                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
-                                <span class="font-semibold text-gray-700">Monday</span>
-                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
-                                <span class="font-semibold text-gray-700">Tuesday</span>
-                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
-                                <span class="font-semibold text-gray-700">Wednesday</span>
-                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
-                                <span class="font-semibold text-gray-700">Thursday</span>
-                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
-                                <span class="font-semibold text-gray-700">Friday</span>
-                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
-                                <span class="font-semibold text-gray-700">Saturday</span>
-                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
-                            </div>
-                            <div class="flex justify-between items-center py-2.5">
-                                <span class="font-semibold text-gray-700">Sunday</span>
-                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 8. FOOTER -->
+    <!-- 7. FOOTER -->
     <footer class="bg-brand-dark text-white py-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div>
@@ -590,7 +569,7 @@
         </div>
     </div>
 
-    <!-- 5. INTERACTIVE ORDER CART DRAWER / MODAL -->
+    <!-- INTERACTIVE ORDER CART DRAWER / MODAL -->
     <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden transition-opacity opacity-0"></div>
     <aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
         <!-- Drawer Header -->
@@ -665,6 +644,7 @@
                 price: 130,
                 oldPrice: 150,
                 badge: 'Festive Offer!',
+                image: '/images/chipo.jpeg',
                 emoji: '🍟',
                 desc: 'Hot, crispy golden fries cooked fresh to order. Christmas & New Year special price!'
             },
@@ -673,6 +653,7 @@
                 name: 'Kuku 1/4',
                 category: 'mains',
                 price: 250,
+                image: '/images/sindi_ya_chipo.jpeg',
                 emoji: '🍗',
                 desc: 'Juicy, well-seasoned quarter chicken, crispy on the outside and tender inside.'
             },
@@ -682,6 +663,7 @@
                 category: 'mains',
                 price: 400,
                 badge: 'House Favorite',
+                image: '/images/chipo.jpeg',
                 emoji: '🍟🍗',
                 desc: 'Our signature combo! Full portion of crispy golden chips served with juicy Kuku.'
             },
@@ -690,6 +672,7 @@
                 name: 'Bhajia',
                 category: 'mains',
                 price: 170,
+                image: '/images/sindi_ya_bhajia.jpeg',
                 emoji: '🥔',
                 desc: 'Crispy spiced potato slices dipped in flavorful batter and fried to golden perfection.'
             },
@@ -699,6 +682,7 @@
                 category: 'sindi',
                 price: 100,
                 badge: 'Sindi Special',
+                image: '/images/sindi_ya_chipo.jpeg',
                 emoji: '🍟🌭',
                 desc: 'Chipo kiasi (fries) paired with 1 hot, juicy sausage. Great value!'
             },
@@ -708,6 +692,7 @@
                 category: 'sindi',
                 price: 150,
                 badge: 'Sindi Special',
+                image: '/images/sindi_ya_bhajia.jpeg',
                 emoji: '🥔🌭',
                 desc: 'Bhajia kiasi paired with 1 hot, juicy sausage. Loaded with flavor!'
             },
@@ -717,6 +702,7 @@
                 category: 'sindi',
                 price: 350,
                 badge: 'King Sindi',
+                image: '/images/sindi_ya_chipo.jpeg',
                 emoji: '🍗🍟',
                 desc: 'Chipo kiasi paired with tasty Kuku. The ultimate quick filling meal!'
             },
@@ -765,22 +751,26 @@
             const filtered = filter === 'all' ? menuItems : menuItems.filter(item => item.category === filter);
 
             grid.innerHTML = filtered.map(item => `
-                <div class="bg-white rounded-3xl p-5 shadow-card border border-gray-100 hover:border-brand-amber transition-all flex flex-col justify-between group">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-card border border-gray-100 hover:border-brand-amber transition-all flex flex-col justify-between group">
                     <div>
-                        <div class="flex items-start justify-between mb-3">
-                            <div class="w-14 h-14 rounded-2xl bg-amber-50 border border-amber-100 flex items-center justify-center text-3xl group-hover:scale-110 transition-transform">
-                                ${item.emoji}
-                            </div>
+                        <div class="h-40 w-full bg-amber-50 border-b border-amber-100 relative overflow-hidden">
+                            ${item.image
+                                ? `<img src="${item.image}" alt="${item.name} at Urban Fry Kitale" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                   <div class="hidden w-full h-full items-center justify-center text-4xl">${item.emoji}</div>`
+                                : `<div class="w-full h-full flex items-center justify-center text-4xl">${item.emoji}</div>`
+                            }
                             ${item.badge ? `
-                                <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full ${item.badge.includes('Festive') ? 'bg-brand-red text-white' : 'bg-amber-100 text-amber-800'}">
+                                <span class="absolute top-3 right-3 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm ${item.badge.includes('Festive') ? 'bg-brand-red text-white' : 'bg-amber-100 text-amber-800'}">
                                     ${item.badge}
                                 </span>
                             ` : ''}
                         </div>
-                        <h3 class="font-display font-extrabold text-lg text-gray-900 mb-1">${item.name}</h3>
-                        <p class="text-gray-600 text-sm mb-4 leading-relaxed">${item.desc}</p>
+                        <div class="p-5 pb-0">
+                            <h3 class="font-display font-extrabold text-lg text-gray-900 mb-1">${item.name}</h3>
+                            <p class="text-gray-600 text-sm mb-4 leading-relaxed">${item.desc}</p>
+                        </div>
                     </div>
-                    <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+                    <div class="flex items-center justify-between p-5 pt-3 mt-2 border-t border-gray-100">
                         <div>
                             ${item.oldPrice ? `<span class="block text-xs text-gray-400 line-through font-semibold">KES ${item.oldPrice}/=</span>` : ''}
                             <span class="font-display font-black text-xl text-brand-red">${item.priceLabel || 'KES ' + item.price}</span>
@@ -857,8 +847,12 @@
                     return `
                         <div class="bg-white border border-gray-200 rounded-2xl p-3 flex items-center justify-between gap-3">
                             <div class="flex items-center gap-3 min-w-0">
-                                <div class="w-11 h-11 rounded-xl bg-amber-50 flex items-center justify-center text-2xl shrink-0">
-                                    ${item.emoji}
+                                <div class="w-11 h-11 rounded-xl bg-amber-50 flex items-center justify-center text-2xl shrink-0 overflow-hidden">
+                                    ${item.image
+                                        ? `<img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                           <span class="hidden w-full h-full items-center justify-center">${item.emoji}</span>`
+                                        : item.emoji
+                                    }
                                 </div>
                                 <div class="truncate">
                                     <h4 class="font-bold text-sm text-gray-900 truncate">${item.name}</h4>
