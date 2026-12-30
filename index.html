@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Metadata -->
+    <title>Urban Fry | Chips Kuku Base - Best Fast Food in Kitale Town</title>
+    <meta name="title" content="Urban Fry | Chips Kuku Base - Best Fast Food in Kitale Town">
+    <meta name="description" content="Craving hot, crispy chips, kuku, bhajia, or sindi specials in Kitale? Visit Urban Fry (Chips Kuku Base) behind Lantern Opp. Vision Gate / Katakala. Free delivery within Kitale town! Open Mon–Sun, 8AM–8PM.">
+    <meta name="keywords" content="Urban Fry Kitale, Chips Kuku Kitale, fast food Kitale, free delivery Kitale, bhajia, sausage, sindi, chipo kuku Kitale, restaurants in Kitale town, Katakala food, Vision Gate Kitale">
+    <meta name="author" content="Urban Fry - Chips Kuku Base">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#B91C1C">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:title" content="Urban Fry | Chips Kuku Base - Best Fast Food in Kitale Town">
+    <meta property="og:description" content="Christmas & New Year Special: Crispy Chips (Chipo) for ONLY KES 130/-! Hot kuku, bhajia, sausages & Sindi combos with FREE delivery within Kitale town.">
+    <meta property="og:locale" content="en_KE">
+    <meta property="og:site_name" content="Urban Fry">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Urban Fry | Chips Kuku Base - Kitale Town">
+    <meta name="twitter:description" content="Crispy Chips @ KES 130/- Festive Offer! Order Kuku, Bhajia, Sindi Specials & Fresh Juice. Free Delivery in Kitale Town.">
+
+    <!-- JSON-LD Structured Data (LocalBusiness / FastFoodRestaurant) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FastFoodRestaurant",
+      "name": "Urban Fry - Chips Kuku Base",
+      "description": "Fast-food restaurant in Kitale town serving crispy chips, roasted/fried kuku, bhajia, sausages, sindi combos, and fresh juice with free delivery within town.",
+      "servesCuisine": ["Fast Food", "Kenyan", "Fried Chicken", "French Fries"],
+      "priceRange": "KES 50 - KES 400",
+      "telephone": "+254748761080",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Behind Lantern Opp. Vision Gate / Katakala",
+        "addressLocality": "Kitale",
+        "addressRegion": "Trans Nzoia County",
+        "addressCountry": "KE"
+      },
+      "openingHours": "Mo-Su 08:00-20:00",
+      "hasMenu": "#menu",
+      "acceptsReservations": "False"
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                        display: ['"Poppins"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#B91C1C',
+                            dark: '#991B1B',
+                            amber: '#F59E0B',
+                            gold: '#FBBF24',
+                            cream: '#FFFBEB',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -10px rgba(185, 28, 28, 0.15)',
+                        'card': '0 4px 20px rgba(0, 0, 0, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Custom animations & utilities */
+        body {
+            background-color: #FAF9F6;
+            color: #1F2937;
+            padding-bottom: 80px; /* Space for mobile sticky bottom bar */
+        }
+        @media (min-width: 768px) {
+            body { padding-bottom: 0; }
+        }
+        .promo-marquee {
+            display: inline-block;
+            animation: pulseGlow 2.5s infinite ease-in-out;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+        .toast-enter {
+            animation: slideUpFade 0.3s ease-out forwards;
+        }
+        @keyframes slideUpFade {
+            from { opacity: 0; transform: translate(-50%, 20px); }
+            to { opacity: 1; transform: translate(-50%, 0); }
+        }
+        .cart-badge-pop {
+            animation: badgePop 0.25s ease-out;
+        }
+        @keyframes badgePop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.35); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-amber selection:text-brand-dark">
+
+    <!-- 1. FESTIVE PROMO BANNER (Top Strip) -->
+    <div id="offers" class="bg-gradient-to-r from-brand-dark via-brand-red to-brand-dark text-white text-center py-2.5 px-3 text-xs sm:text-sm font-bold tracking-wide shadow-md relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+            <span class="bg-brand-gold text-brand-dark px-2 py-0.5 rounded-full text-[11px] font-extrabold uppercase tracking-wider promo-marquee">
+                🎄 Festive Offer
+            </span>
+            <span>
+                Christmas &amp; New Year Special: Crispy Chips (Chipo) for ONLY <span class="text-brand-gold underline decoration-2 underline-offset-2 text-sm sm:text-base font-extrabold">KES 130/-</span> <span class="opacity-80 line-through font-normal">(was 150/=)</span>!
+            </span>
+        </div>
+    </div>
+
+    <!-- STICKY TOP NAVIGATION BAR -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-brand-red to-brand-dark text-brand-gold flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-fire-flame-curved text-xl"></i>
+                </div>
+                <div class="leading-tight">
+                    <span class="font-display font-black text-xl sm:text-2xl text-brand-red tracking-tight block">URBAN FRY</span>
+                    <span class="text-[10px] sm:text-xs font-bold text-brand-amber uppercase tracking-widest block -mt-0.5">Chips Kuku Base</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8 font-semibold text-sm text-gray-700">
+                <a href="#specials" class="hover:text-brand-red transition-colors">Sindi Specials</a>
+                <a href="#menu" class="hover:text-brand-red transition-colors">Full Menu</a>
+                <a href="#why-us" class="hover:text-brand-red transition-colors">Why Us</a>
+                <a href="#contact" class="hover:text-brand-red transition-colors">Location &amp; Contact</a>
+            </nav>
+
+            <!-- Right Actions: Cart Button -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="tel:+254748761080" class="hidden sm:inline-flex items-center gap-2 text-sm font-bold text-gray-800 hover:text-brand-red px-3 py-2 rounded-xl transition-colors">
+                    <i class="fa-solid fa-phone text-brand-red"></i>
+                    <span>0748 761 080</span>
+                </a>
+                <button onclick="toggleCart(true)" class="relative bg-brand-red hover:bg-brand-dark text-white px-4 py-2.5 rounded-xl font-bold text-sm flex items-center gap-2 shadow-soft transition-all active:scale-95">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="hidden xs:inline">Order</span>
+                    <span id="nav-cart-count" class="bg-brand-gold text-brand-dark text-xs font-black px-2 py-0.5 rounded-full min-w-[22px] text-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-brand-dark via-brand-red to-red-800 text-white">
+        <!-- Subtle Decorative Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#FBBF24 1.5px, transparent 1.5px); background-size: 24px 24px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Hero Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/20 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold text-brand-gold mb-5">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Kitale Town • Behind Lantern Opp. Vision Gate</span>
+                    </div>
+
+                    <h1 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl leading-[1.1] tracking-tight mb-4">
+                        Urban Fry <br>
+                        <span class="text-brand-gold">Chips Kuku Base</span>
+                    </h1>
+                    
+                    <p class="text-red-100 text-base sm:text-lg lg:text-xl max-w-2xl mx-auto lg:mx-0 font-medium mb-6 leading-relaxed">
+                        Hot, Crispy &amp; Freshly Made in Kitale Town. Enjoy golden chips, juicy kuku, spiced bhajia &amp; our famous Sindi combos. 
+                        <strong class="text-white">Free Delivery Within Town!</strong>
+                    </p>
+
+                    <!-- Quick Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3 mb-8">
+                        <span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/15 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold">
+                            <i class="fa-solid fa-clock text-brand-gold"></i> Open Daily 8AM–8PM
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/15 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold">
+                            <i class="fa-solid fa-motorcycle text-brand-gold"></i> Free Town Delivery
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/15 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold">
+                            <i class="fa-solid fa-fire text-brand-gold"></i> Freshly Made Daily
+                        </span>
+                    </div>
+
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
+                        <a href="https://wa.me/254748761080?text=Hello%20Urban%20Fry!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold px-7 py-4 rounded-2xl shadow-lg shadow-emerald-900/30 transition-all active:scale-95 text-base">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>Order on WhatsApp</span>
+                        </a>
+                        <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-brand-gold hover:bg-yellow-400 text-brand-dark font-extrabold px-7 py-4 rounded-2xl shadow-lg transition-all active:scale-95 text-base">
+                            <i class="fa-solid fa-utensils"></i>
+                            <span>Explore Menu</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Appetizing Food Showcase Card (No broken external URLs) -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-sm lg:max-w-full">
+                        <!-- Festive Badge -->
+                        <div class="absolute -top-4 -right-2 sm:-right-4 z-20 bg-brand-gold text-brand-dark rounded-2xl px-4 py-2.5 shadow-xl border-2 border-white rotate-3 text-center">
+                            <span class="block text-[10px] font-extrabold uppercase tracking-wider">Festive Offer</span>
+                            <span class="block font-display font-black text-2xl leading-none">KES 130/-</span>
+                            <span class="block text-[10px] font-bold line-through opacity-75">Was 150/=</span>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-5 sm:p-6 shadow-2xl">
+                            <div class="grid grid-cols-2 gap-3.5">
+                                <div class="bg-gradient-to-br from-amber-400 to-orange-500 rounded-2xl p-4 text-center shadow-inner text-brand-dark">
+                                    <div class="text-5xl mb-2 drop-shadow-sm">🍟</div>
+                                    <h3 class="font-display font-extrabold text-base">Crispy Chips</h3>
+                                    <p class="text-xs font-bold opacity-85">Chipo @ KES 130</p>
+                                </div>
+                                <div class="bg-gradient-to-br from-red-500 to-red-700 rounded-2xl p-4 text-center shadow-inner text-white border border-white/10">
+                                    <div class="text-5xl mb-2 drop-shadow-sm">🍗</div>
+                                    <h3 class="font-display font-extrabold text-base">Juicy Kuku</h3>
+                                    <p class="text-xs font-bold text-brand-gold">1/4 @ KES 250</p>
+                                </div>
+                                <div class="bg-gradient-to-br from-yellow-300 to-amber-500 rounded-2xl p-4 text-center shadow-inner text-brand-dark">
+                                    <div class="text-5xl mb-2 drop-shadow-sm">🥔</div>
+                                    <h3 class="font-display font-extrabold text-base">Spiced Bhajia</h3>
+                                    <p class="text-xs font-bold opacity-85">Full @ KES 170</p>
+                                </div>
+                                <div class="bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl p-4 text-center shadow-inner text-white border border-white/10">
+                                    <div class="text-5xl mb-2 drop-shadow-sm">🌭</div>
+                                    <h3 class="font-display font-extrabold text-base">Sindi Combos</h3>
+                                    <p class="text-xs font-bold text-brand-gold">From KES 100</p>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 bg-black/25 rounded-2xl p-3.5 flex items-center justify-between">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="w-9 h-9 rounded-full bg-brand-gold text-brand-dark flex items-center justify-center font-black">
+                                        <i class="fa-solid fa-star"></i>
+                                    </span>
+                                    <div class="text-left leading-tight">
+                                        <p class="text-xs font-bold text-brand-gold uppercase">Kitale's Favorite</p>
+                                        <p class="text-sm font-extrabold text-white">Hot &amp; Ready in Minutes</p>
+                                    </div>
+                                </div>
+                                <button onclick="addToCart('chips')" class="bg-white text-brand-red hover:bg-brand-gold hover:text-brand-dark font-extrabold text-xs px-3.5 py-2 rounded-xl transition-colors">
+                                    + Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SINDI SPECIALS SECTION ("Sindi ni Sindikisha!") -->
+    <section id="specials" class="py-12 sm:py-16 bg-brand-cream border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-block bg-brand-red text-white text-xs font-extrabold uppercase tracking-widest px-3.5 py-1 rounded-full mb-3">
+                    🔥 Best Value Combos
+                </span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl text-gray-900 mb-2">
+                    Sindi ni <span class="text-brand-red">Sindikisha!</span>
+                </h2>
+                <p class="text-gray-600 text-sm sm:text-base font-medium">
+                    Hungry on a budget? Grab our deliciously loaded Sindi combos made fresh to order.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Sindi 1 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border-2 border-amber-200 hover:border-brand-red transition-all hover:-translate-y-1 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-4 right-4 bg-amber-100 text-amber-800 text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                        POPULAR
+                    </div>
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-4xl mb-4">
+                            🍟🌭
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-gray-900 mb-1">Sindi ya Chipo</h3>
+                        <p class="text-gray-600 text-sm mb-4">Chipo kiasi (crispy golden fries) + 1 juicy Sausage.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <div>
+                            <span class="block text-[11px] font-bold text-gray-400 uppercase">Combo Price</span>
+                            <span class="font-display font-black text-2xl text-brand-red">KES 100</span>
+                        </div>
+                        <button onclick="addToCart('sindi-chipo')" class="bg-brand-red hover:bg-brand-dark text-white font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 transition-all active:scale-95">
+                            <i class="fa-solid fa-plus"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sindi 2 -->
+                <div class="bg-white rounded-3xl p-6 shadow-card border-2 border-amber-200 hover:border-brand-red transition-all hover:-translate-y-1 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-4 right-4 bg-red-100 text-brand-red text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                        MUST TRY
+                    </div>
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-4xl mb-4">
+                            🥔🌭
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-gray-900 mb-1">Sindi ya Bhajia</h3>
+                        <p class="text-gray-600 text-sm mb-4">Bhajia kiasi (spiced battered potatoes) + 1 juicy Sausage.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <div>
+                            <span class="block text-[11px] font-bold text-gray-400 uppercase">Combo Price</span>
+                            <span class="font-display font-black text-2xl text-brand-red">KES 150</span>
+                        </div>
+                        <button onclick="addToCart('sindi-bhajia')" class="bg-brand-red hover:bg-brand-dark text-white font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 transition-all active:scale-95">
+                            <i class="fa-solid fa-plus"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sindi 3 -->
+                <div class="bg-gradient-to-br from-brand-red to-brand-dark text-white rounded-3xl p-6 shadow-xl border-2 border-brand-gold hover:-translate-y-1 transition-all flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-4 right-4 bg-brand-gold text-brand-dark text-[11px] font-black px-2.5 py-1 rounded-full">
+                        🔥 KING COMBO
+                    </div>
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-white/15 border border-white/20 flex items-center justify-center text-4xl mb-4">
+                            🍟🍗
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-white mb-1">Sindi ya Kuku</h3>
+                        <p class="text-red-100 text-sm mb-4">Chipo kiasi (crispy golden fries) + tasty fried/roasted Kuku piece.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-white/15">
+                        <div>
+                            <span class="block text-[11px] font-bold text-brand-gold uppercase">Combo Price</span>
+                            <span class="font-display font-black text-2xl text-brand-gold">KES 350</span>
+                        </div>
+                        <button onclick="addToCart('sindi-kuku')" class="bg-brand-gold hover:bg-yellow-400 text-brand-dark font-extrabold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 transition-all active:scale-95">
+                            <i class="fa-solid fa-plus"></i> Add to Order
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE MENU SECTION -->
+    <section id="menu" class="py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-brand-red font-extrabold text-xs uppercase tracking-widest block mb-2">Freshly Prepared Daily</span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl text-gray-900 mb-3">Our Delicious Menu</h2>
+                <p class="text-gray-600 text-sm sm:text-base">Tap <strong>+ Add</strong> on any item to build your order and send it straight to our WhatsApp!</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-10" id="category-tabs">
+                <button onclick="filterMenu('all')" data-cat="all" class="cat-tab active bg-brand-red text-white px-5 py-2.5 rounded-full text-sm font-bold shadow-sm transition-all">
+                    All Items
+                </button>
+                <button onclick="filterMenu('mains')" data-cat="mains" class="cat-tab bg-white text-gray-700 border border-gray-200 hover:border-brand-red px-5 py-2.5 rounded-full text-sm font-bold transition-all">
+                    Main Meals
+                </button>
+                <button onclick="filterMenu('sindi')" data-cat="sindi" class="cat-tab bg-white text-gray-700 border border-gray-200 hover:border-brand-red px-5 py-2.5 rounded-full text-sm font-bold transition-all">
+                    Sindi Specials
+                </button>
+                <button onclick="filterMenu('sides')" data-cat="sides" class="cat-tab bg-white text-gray-700 border border-gray-200 hover:border-brand-red px-5 py-2.5 rounded-full text-sm font-bold transition-all">
+                    Sides &amp; Drinks
+                </button>
+            </div>
+
+            <!-- Menu Grid (Populated via JS) -->
+            <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Menu items rendered here dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. WHY CHOOSE URBAN FRY / INFO STRIP -->
+    <section id="why-us" class="py-12 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
+                <!-- Feature 1 -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 flex flex-col md:flex-row items-center md:items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-brand-amber text-brand-dark flex items-center justify-center text-2xl shrink-0">
+                        <i class="fa-solid fa-motorcycle"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-lg mb-1">Free Delivery in Town</h3>
+                        <p class="text-gray-300 text-sm">Enjoy FREE delivery within Kitale town! Outside town delivered at a small, fair fee.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 flex flex-col md:flex-row items-center md:items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-brand-red text-white flex items-center justify-center text-2xl shrink-0">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-lg mb-1">Open Every Day</h3>
+                        <p class="text-gray-300 text-sm">Serving you hot &amp; fresh from <strong>Monday to Sunday, 8:00 AM – 8:00 PM</strong>.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 flex flex-col md:flex-row items-center md:items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500 text-white flex items-center justify-center text-2xl shrink-0">
+                        <i class="fa-solid fa-phone-volume"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-lg mb-1">Quick Call Lines</h3>
+                        <div class="flex flex-col sm:flex-row gap-2 mt-1">
+                            <a href="tel:+254748761080" class="text-brand-gold hover:underline font-bold text-sm">0748 761 080</a>
+                            <span class="hidden sm:inline text-gray-500">|</span>
+                            <a href="tel:+254745480943" class="text-brand-gold hover:underline font-bold text-sm">0745 480 943</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. LOCATION & CONTACT SECTION -->
+    <section id="contact" class="py-12 sm:py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-brand-red font-extrabold text-xs uppercase tracking-widest block mb-2">Find Us in Kitale</span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl text-gray-900 mb-2">Location &amp; Contact</h2>
+                <p class="text-gray-600 text-sm sm:text-base">Walk in for hot takeaway or call us for swift delivery right to your doorstep.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Contact & Directions Card -->
+                <div class="bg-brand-cream rounded-3xl p-6 sm:p-8 border border-amber-200 shadow-card flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brand-red text-white flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 text-base">Our Location</h3>
+                                <p class="text-gray-700 font-medium text-sm sm:text-base">
+                                    Kitale Town, Behind Lantern<br>
+                                    Opposite Vision Gate / Katakala
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 text-base">Phone &amp; WhatsApp Orders</h3>
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-2 mt-1.5">
+                                    <a href="tel:+254748761080" class="inline-flex items-center gap-2 bg-white border border-gray-200 hover:border-brand-red px-4 py-2 rounded-xl font-bold text-sm text-gray-800 transition-colors">
+                                        <i class="fa-solid fa-phone text-brand-red"></i> 0748 761 080
+                                    </a>
+                                    <a href="tel:+254745480943" class="inline-flex items-center gap-2 bg-white border border-gray-200 hover:border-brand-red px-4 py-2 rounded-xl font-bold text-sm text-gray-800 transition-colors">
+                                        <i class="fa-solid fa-phone text-brand-red"></i> 0745 480 943
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brand-amber text-brand-dark flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-truck-fast"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 text-base">Delivery Info</h3>
+                                <p class="text-gray-700 text-sm">
+                                    <strong class="text-emerald-700">FREE delivery</strong> within Kitale town.<br>
+                                    Outside town at a small fee.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-amber-200 flex flex-col sm:flex-row gap-3">
+                        <a href="https://wa.me/254748761080?text=Hello%20Urban%20Fry!%20I%20would%20like%20to%20order." target="_blank" rel="noopener" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Order on 0748 761 080
+                        </a>
+                        <a href="https://wa.me/254745480943?text=Hello%20Urban%20Fry!%20I%20would%20like%20to%20order." target="_blank" rel="noopener" class="flex-1 bg-gray-900 hover:bg-gray-800 text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg text-brand-gold"></i> Order on 0745 480 943
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Operating Hours Card -->
+                <div class="bg-gray-50 rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <h3 class="font-display font-extrabold text-xl text-gray-900 flex items-center gap-2">
+                                <i class="fa-regular fa-clock text-brand-red"></i> Opening Hours
+                            </h3>
+                            <span id="open-status-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">
+                                Open Daily
+                            </span>
+                        </div>
+                        
+                        <div class="space-y-3 text-sm sm:text-base">
+                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
+                                <span class="font-semibold text-gray-700">Monday</span>
+                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
+                                <span class="font-semibold text-gray-700">Tuesday</span>
+                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
+                                <span class="font-semibold text-gray-700">Wednesday</span>
+                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
+                                <span class="font-semibold text-gray-700">Thursday</span>
+                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
+                                <span class="font-semibold text-gray-700">Friday</span>
+                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2.5 border-b border-gray-200">
+                                <span class="font-semibold text-gray-700">Saturday</span>
+                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2.5">
+                                <span class="font-semibold text-gray-700">Sunday</span>
+                                <span class="font-bold text-gray-900">8:00 AM – 8:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-brand-dark text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <span class="font-display font-black text-2xl tracking-tight text-white">URBAN FRY</span>
+                <p class="text-brand-gold text-xs font-bold uppercase tracking-widest mt-0.5">Chips Kuku Base • Kitale Town</p>
+                <p class="text-red-200 text-xs mt-2">&copy; 2026 Urban Fry. All rights reserved.</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-semibold text-red-100">
+                <a href="#specials" class="hover:text-brand-gold transition-colors">Sindi Specials</a>
+                <a href="#menu" class="hover:text-brand-gold transition-colors">Menu</a>
+                <a href="#offers" class="hover:text-brand-gold transition-colors">Festive Offer</a>
+                <a href="#contact" class="hover:text-brand-gold transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY MOBILE BOTTOM ACTION BAR -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-gray-200 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] px-3 py-2.5">
+        <div class="grid grid-cols-3 gap-2">
+            <a href="tel:+254748761080" class="flex flex-col items-center justify-center py-1.5 rounded-xl bg-gray-100 text-gray-800 font-bold text-[11px] active:scale-95 transition-transform">
+                <i class="fa-solid fa-phone text-brand-red text-base mb-0.5"></i>
+                Call Now
+            </a>
+            <a href="https://wa.me/254748761080?text=Hello%20Urban%20Fry!%20I%20would%20like%20to%20order." target="_blank" rel="noopener" class="flex flex-col items-center justify-center py-1.5 rounded-xl bg-emerald-600 text-white font-bold text-[11px] active:scale-95 transition-transform">
+                <i class="fa-brands fa-whatsapp text-base mb-0.5"></i>
+                WhatsApp
+            </a>
+            <button onclick="toggleCart(true)" class="relative flex flex-col items-center justify-center py-1.5 rounded-xl bg-brand-red text-white font-bold text-[11px] active:scale-95 transition-transform">
+                <span id="mobile-cart-count" class="absolute -top-1.5 right-3 bg-brand-gold text-brand-dark text-[10px] font-black px-1.5 py-0.5 rounded-full min-w-[18px]">0</span>
+                <i class="fa-solid fa-bag-shopping text-base mb-0.5"></i>
+                View Cart
+            </button>
+        </div>
+    </div>
+
+    <!-- 5. INTERACTIVE ORDER CART DRAWER / MODAL -->
+    <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden transition-opacity opacity-0"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Drawer Header -->
+        <div class="p-5 border-b border-gray-100 flex items-center justify-between bg-brand-red text-white">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-bag-shopping text-xl text-brand-gold"></i>
+                <div>
+                    <h3 class="font-display font-extrabold text-lg leading-none">Your Order</h3>
+                    <span class="text-xs text-red-100">Urban Fry • Kitale</span>
+                </div>
+            </div>
+            <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3">
+            <!-- Dynamically populated -->
+        </div>
+
+        <!-- Checkout Form & Total -->
+        <div class="p-5 border-t border-gray-200 bg-gray-50 space-y-4">
+            <div class="flex items-center justify-between text-lg font-extrabold text-gray-900">
+                <span>Total:</span>
+                <span id="cart-total" class="text-brand-red font-display text-2xl">KES 0</span>
+            </div>
+
+            <!-- Delivery Option -->
+            <div class="grid grid-cols-2 gap-2">
+                <label class="cursor-pointer">
+                    <input type="radio" name="deliveryType" value="Delivery (Free in Kitale Town)" checked class="peer sr-only">
+                    <div class="text-center py-2 px-2 rounded-xl border border-gray-300 bg-white text-xs font-bold text-gray-700 peer-checked:border-brand-red peer-checked:bg-red-50 peer-checked:text-brand-red transition-all">
+                        <i class="fa-solid fa-motorcycle mr-1"></i> Delivery
+                    </div>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="deliveryType" value="Pickup at Urban Fry (Behind Lantern)" class="peer sr-only">
+                    <div class="text-center py-2 px-2 rounded-xl border border-gray-300 bg-white text-xs font-bold text-gray-700 peer-checked:border-brand-red peer-checked:bg-red-50 peer-checked:text-brand-red transition-all">
+                        <i class="fa-solid fa-store mr-1"></i> Pickup
+                    </div>
+                </label>
+            </div>
+
+            <div class="space-y-2.5">
+                <input type="text" id="customer-name" placeholder="Your Name (e.g., John)" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-red focus:border-transparent bg-white">
+                <input type="text" id="customer-location" placeholder="Location / Landmark in Kitale (e.g., Near Vision Gate)" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-red focus:border-transparent bg-white">
+            </div>
+
+            <button onclick="sendWhatsAppOrder()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3.5 rounded-2xl shadow-lg flex items-center justify-center gap-2 transition-all active:scale-95">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>Send Order via WhatsApp</span>
+            </button>
+            <p class="text-[11px] text-center text-gray-500">Free delivery within Kitale town. Outside town at a small fee.</p>
+        </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-24 md:bottom-6 left-1/2 -translate-x-1/2 bg-gray-900 text-white px-5 py-3 rounded-2xl shadow-xl text-sm font-bold flex items-center gap-2 z-50 hidden">
+        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+        <span id="toast-msg">Added to order!</span>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // Menu Data
+        const menuItems = [
+            {
+                id: 'chips',
+                name: 'Chips (Chipo)',
+                category: 'mains',
+                price: 130,
+                oldPrice: 150,
+                badge: 'Festive Offer!',
+                emoji: '🍟',
+                desc: 'Hot, crispy golden fries cooked fresh to order. Christmas & New Year special price!'
+            },
+            {
+                id: 'kuku-quarter',
+                name: 'Kuku 1/4',
+                category: 'mains',
+                price: 250,
+                emoji: '🍗',
+                desc: 'Juicy, well-seasoned quarter chicken, crispy on the outside and tender inside.'
+            },
+            {
+                id: 'chips-kuku',
+                name: 'Chips Kuku',
+                category: 'mains',
+                price: 400,
+                badge: 'House Favorite',
+                emoji: '🍟🍗',
+                desc: 'Our signature combo! Full portion of crispy golden chips served with juicy Kuku.'
+            },
+            {
+                id: 'bhajia',
+                name: 'Bhajia',
+                category: 'mains',
+                price: 170,
+                emoji: '🥔',
+                desc: 'Crispy spiced potato slices dipped in flavorful batter and fried to golden perfection.'
+            },
+            {
+                id: 'sindi-chipo',
+                name: 'Sindi ya Chipo',
+                category: 'sindi',
+                price: 100,
+                badge: 'Sindi Special',
+                emoji: '🍟🌭',
+                desc: 'Chipo kiasi (fries) paired with 1 hot, juicy sausage. Great value!'
+            },
+            {
+                id: 'sindi-bhajia',
+                name: 'Sindi ya Bhajia',
+                category: 'sindi',
+                price: 150,
+                badge: 'Sindi Special',
+                emoji: '🥔🌭',
+                desc: 'Bhajia kiasi paired with 1 hot, juicy sausage. Loaded with flavor!'
+            },
+            {
+                id: 'sindi-kuku',
+                name: 'Sindi ya Kuku',
+                category: 'sindi',
+                price: 350,
+                badge: 'King Sindi',
+                emoji: '🍗🍟',
+                desc: 'Chipo kiasi paired with tasty Kuku. The ultimate quick filling meal!'
+            },
+            {
+                id: 'sausage',
+                name: 'Sausage',
+                category: 'sides',
+                price: 60,
+                emoji: '🌭',
+                desc: 'Hot, savory fried sausage—perfect as a quick snack or add-on.'
+            },
+            {
+                id: 'sausage-sindi',
+                name: 'Sausage Sindi',
+                category: 'sides',
+                price: 100,
+                emoji: '🌭✨',
+                desc: 'Classic Sausage Sindi deal served hot with optional kachumbari/sauce.'
+            },
+            {
+                id: 'fresh-juice',
+                name: 'Fresh Juice',
+                category: 'sides',
+                price: 50,
+                emoji: '🍹',
+                desc: 'Refreshing chilled fresh fruit juice to wash down your crispy meal.'
+            },
+            {
+                id: 'soft-drinks',
+                name: 'Soft Drinks',
+                category: 'sides',
+                price: 50,
+                priceLabel: 'KES 50+',
+                emoji: '🥤',
+                desc: 'Chilled sodas available (Coca-Cola, Fanta, Sprite & more—ask for flavors).'
+            }
+        ];
+
+        // Cart state
+        let cart = {};
+        let currentFilter = 'all';
+
+        // Render Menu Items
+        function renderMenu(filter = 'all') {
+            const grid = document.getElementById('menu-grid');
+            const filtered = filter === 'all' ? menuItems : menuItems.filter(item => item.category === filter);
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-white rounded-3xl p-5 shadow-card border border-gray-100 hover:border-brand-amber transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-start justify-between mb-3">
+                            <div class="w-14 h-14 rounded-2xl bg-amber-50 border border-amber-100 flex items-center justify-center text-3xl group-hover:scale-110 transition-transform">
+                                ${item.emoji}
+                            </div>
+                            ${item.badge ? `
+                                <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full ${item.badge.includes('Festive') ? 'bg-brand-red text-white' : 'bg-amber-100 text-amber-800'}">
+                                    ${item.badge}
+                                </span>
+                            ` : ''}
+                        </div>
+                        <h3 class="font-display font-extrabold text-lg text-gray-900 mb-1">${item.name}</h3>
+                        <p class="text-gray-600 text-sm mb-4 leading-relaxed">${item.desc}</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+                        <div>
+                            ${item.oldPrice ? `<span class="block text-xs text-gray-400 line-through font-semibold">KES ${item.oldPrice}/=</span>` : ''}
+                            <span class="font-display font-black text-xl text-brand-red">${item.priceLabel || 'KES ' + item.price}</span>
+                        </div>
+                        <button onclick="addToCart('${item.id}')" class="bg-brand-red hover:bg-brand-dark text-white font-bold px-4 py-2 rounded-xl text-sm flex items-center gap-1.5 shadow-sm transition-all active:scale-95">
+                            <i class="fa-solid fa-plus text-xs"></i> Add
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Category Filter Handler
+        function filterMenu(category) {
+            currentFilter = category;
+            document.querySelectorAll('.cat-tab').forEach(btn => {
+                if (btn.dataset.cat === category) {
+                    btn.className = 'cat-tab active bg-brand-red text-white px-5 py-2.5 rounded-full text-sm font-bold shadow-sm transition-all';
+                } else {
+                    btn.className = 'cat-tab bg-white text-gray-700 border border-gray-200 hover:border-brand-red px-5 py-2.5 rounded-full text-sm font-bold transition-all';
+                }
+            });
+            renderMenu(category);
+        }
+
+        // Add Item to Cart
+        function addToCart(id) {
+            if (!cart[id]) {
+                cart[id] = 1;
+            } else {
+                cart[id]++;
+            }
+            const item = menuItems.find(i => i.id === id);
+            updateCartUI();
+            showToast(`${item.name} added to order!`);
+        }
+
+        // Update Item Quantity
+        function updateQty(id, delta) {
+            if (!cart[id]) return;
+            cart[id] += delta;
+            if (cart[id] <= 0) {
+                delete cart[id];
+            }
+            updateCartUI();
+        }
+
+        // Render Cart UI
+        function updateCartUI() {
+            const container = document.getElementById('cart-items-container');
+            const totalEl = document.getElementById('cart-total');
+            const navBadge = document.getElementById('nav-cart-count');
+            const mobileBadge = document.getElementById('mobile-cart-count');
+
+            const entries = Object.entries(cart);
+            let totalCount = 0;
+            let totalPrice = 0;
+
+            if (entries.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 text-gray-400">
+                        <i class="fa-solid fa-basket-shopping text-5xl mb-3 opacity-30"></i>
+                        <p class="font-bold text-gray-600">Your cart is empty</p>
+                        <p class="text-xs mt-1">Tap "+ Add" on any meal to get started!</p>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = entries.map(([id, qty]) => {
+                    const item = menuItems.find(i => i.id === id);
+                    const subtotal = item.price * qty;
+                    totalCount += qty;
+                    totalPrice += subtotal;
+
+                    return `
+                        <div class="bg-white border border-gray-200 rounded-2xl p-3 flex items-center justify-between gap-3">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-11 h-11 rounded-xl bg-amber-50 flex items-center justify-center text-2xl shrink-0">
+                                    ${item.emoji}
+                                </div>
+                                <div class="truncate">
+                                    <h4 class="font-bold text-sm text-gray-900 truncate">${item.name}</h4>
+                                    <p class="text-xs font-bold text-brand-red">KES ${subtotal}</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 bg-gray-100 rounded-xl p-1 shrink-0">
+                                <button onclick="updateQty('${id}', -1)" class="w-7 h-7 rounded-lg bg-white text-gray-700 font-bold hover:text-brand-red shadow-sm flex items-center justify-center">-</button>
+                                <span class="text-sm font-extrabold w-5 text-center">${qty}</span>
+                                <button onclick="updateQty('${id}', 1)" class="w-7 h-7 rounded-lg bg-white text-gray-700 font-bold hover:text-brand-red shadow-sm flex items-center justify-center">+</button>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            totalEl.textContent = `KES ${totalPrice}`;
+            navBadge.textContent = totalCount;
+            mobileBadge.textContent = totalCount;
+
+            // Subtle badge pop animation
+            navBadge.classList.remove('cart-badge-pop');
+            void navBadge.offsetWidth;
+            navBadge.classList.add('cart-badge-pop');
+        }
+
+        // Toggle Cart Drawer
+        function toggleCart(open) {
+            const overlay = document.getElementById('cart-overlay');
+            const drawer = document.getElementById('cart-drawer');
+            if (open) {
+                overlay.classList.remove('hidden');
+                setTimeout(() => {
+                    overlay.classList.remove('opacity-0');
+                    drawer.classList.remove('translate-x-full');
+                }, 10);
+            } else {
+                overlay.classList.add('opacity-0');
+                drawer.classList.add('translate-x-full');
+                setTimeout(() => overlay.classList.add('hidden'), 300);
+            }
+        }
+
+        // Toast Notification
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('toast-enter');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2200);
+        }
+
+        // Send Order via WhatsApp
+        function sendWhatsAppOrder() {
+            const entries = Object.entries(cart);
+            if (entries.length === 0) {
+                showToast('Please add at least one item first!');
+                return;
+            }
+
+            const name = document.getElementById('customer-name').value.trim() || 'Customer';
+            const location = document.getElementById('customer-location').value.trim() || 'Kitale Town';
+            const deliveryType = document.querySelector('input[name="deliveryType"]:checked').value;
+
+            let message = `Hello *Urban Fry (Chips Kuku Base)*! I would like to place an order:\n\n`;
+            let total = 0;
+
+            entries.forEach(([id, qty]) => {
+                const item = menuItems.find(i => i.id === id);
+                const sub = item.price * qty;
+                total += sub;
+                message += `• ${qty}x ${item.name} — KES ${sub}\n`;
+            });
+
+            message += `\n*Total: KES ${total}*\n`;
+            message += `Method: ${deliveryType}\n`;
+            message += `Name: ${name}\n`;
+            message += `Location/Landmark: ${location}\n`;
+
+            const url = `https://wa.me/254748761080?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderMenu('all');
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
